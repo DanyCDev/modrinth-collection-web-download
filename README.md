@@ -1,7 +1,7 @@
 
 # Modrinth Collection Downloader
 
-A fully client-side web app that allows you to download all mods from a **Modrinth collection** and package them into a single `.zip` file entirely from your browser. [Try it for yourself - https://md.dkg.sk](https://md.dkg.sk)
+A fully client-side web app that allows you to download all mods from a **Modrinth collection** and package them into a single `.zip` file entirely from your browser. [Try it for yourself - https://mdownload.vercel.app/](https://mdownload.vercel.app/)
 
 ---
 
